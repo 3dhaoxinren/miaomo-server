@@ -18,7 +18,7 @@
 
 ## 目录
 
-`source/backend` 是 FastAPI 服务，`source/webapp` 是 Next.js 界面，`deployment` 提供构建、环境初始化和离线恢复工具。运行时 `data` 保存 SQLite 数据库与照片，环境文件由用户在本机生成，均不纳入版本库。源项目许可证保留在根目录 [LICENSE](LICENSE) 和 [source/LICENSE](source/LICENSE)。
+`source/backend` 是 FastAPI 服务，`source/webapp` 是 Next.js 界面，`deployment` 提供构建、环境初始化和离线恢复工具。运行时 `data` 保存 SQLite 数据库与照片，环境文件由用户在本机生成，均不纳入版本库。源项目许可证保留在[LICENSE-UPSTREAM-MIT](LICENSE-UPSTREAM-MIT) 和 [source/LICENSE](source/LICENSE)。
 
 ## 新安装
 
@@ -72,3 +72,10 @@ sh deployment/restore.sh /absolute/path/inksight-local-backup.zip
 ESP32-C3 驱动 A1 四色屏出现中间竖向明暗带时，可参考 [A1 刷新修复与验证](docs/A1_REFRESH_FIX.md)。仓库提供针对指定固件基线的 [驱动修复源码与离线构建工具](firmware/esp32-c3-a1/README.md)，构建前严格校验基线哈希。它沿用现有接线与 InkSight 服务端接口，不是可直接替换任意固件的通用刷机包。
 
 查看服务日志：`docker compose logs --tail=100 backend web`。更改环境配置后执行 `docker compose up -d`。
+
+
+## MITNC-1.1 许可说明
+
+本项目自有原创部分及修改采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)。
+第三方部分保留原许可；此前版本的许可不追溯变更。详见 [许可范围](LICENSING.md)。
+这是源码可用许可，不是 OSI 开源许可。

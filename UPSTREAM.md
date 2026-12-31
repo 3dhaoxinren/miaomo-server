@@ -7,7 +7,7 @@ miaomo-server 是基于 [datascale-ai/inksight](https://github.com/datascale-ai/
 - 上游仓库：https://github.com/datascale-ai/inksight
 - 引入基线：[ea73138e8f69b8632d39295afeab32c3560d92c4](https://github.com/datascale-ai/inksight/tree/ea73138e8f69b8632d39295afeab32c3560d92c4)
 - 上游许可证：[MIT，Copyright (c) 2026 datascale-ai](https://github.com/datascale-ai/inksight/blob/ea73138e8f69b8632d39295afeab32c3560d92c4/LICENSE)
-- 原许可证完整保留于 [LICENSE](LICENSE) 与 [source/LICENSE](source/LICENSE)。
+- 原许可证完整保留于 [LICENSE-UPSTREAM-MIT](LICENSE-UPSTREAM-MIT) 与 [source/LICENSE](source/LICENSE)。
 
 本仓库从已经运行和验证的本地版源码建立独立历史。上述提交是代码来源基线，不表示本仓库是该提交的原样镜像。
 

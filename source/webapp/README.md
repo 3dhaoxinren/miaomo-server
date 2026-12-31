@@ -21,4 +21,4 @@
 
 设置页可下载包含数据库与照片的完整 ZIP 备份。恢复使用发行包的离线恢复命令，在停止服务后执行。
 
-基于 [datascale-ai/inksight](https://github.com/datascale-ai/inksight)，遵循原 MIT 许可，发行包保留原项目及第三方署名。
+基于 [datascale-ai/inksight](https://github.com/datascale-ai/inksight)，上游部分遵循原 MIT 许可，自有修改采用根目录 MITNC-1.1（见 ../../LICENSING.md），发行包保留原项目及第三方署名。

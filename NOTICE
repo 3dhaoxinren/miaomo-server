@@ -8,7 +8,7 @@ Base revision: ea73138e8f69b8632d39295afeab32c3560d92c4
 Copyright (c) 2026 datascale-ai.
 
 The complete original MIT license and copyright notice are preserved without
-modification in LICENSE and source/LICENSE. Local changes include the account-free
+modification in LICENSE-UPSTREAM-MIT and source/LICENSE. Local changes include the account-free
 LAN console, frame workspace, photo editing/color profiles, backup/restore and
 router deployment tooling. This distribution is not an official InkSight release
 and does not imply endorsement by the upstream authors. See UPSTREAM.md.

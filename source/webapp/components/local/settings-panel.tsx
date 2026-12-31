@@ -79,7 +79,7 @@ export function SettingsPanel({ locale, mac }: { locale: Locale; mac: string }) 
           <Link href={`${withLocalePath(locale, "/widget")}${mac ? `?mac=${encodeURIComponent(mac)}` : ""}`}>{en ? "Desktop widget" : "桌面挂件"}<ArrowUpRight size={17} /></Link>
           <Link href={withLocalePath(locale, "/docs")}>{en ? "Setup, voice & help" : "配网、语音与使用指南"}<ArrowUpRight size={17} /></Link>
         </div></section>
-        <section className="local-panel"><h2>{en ? "About this home" : "关于本地版"}</h2><p>InkSight Local · {en ? "No account needed" : "无需账号"}</p><p className="mt-3">{en ? "Based on InkSight, distributed under the MIT license. Original project and third-party notices are included in the distribution." : "基于 InkSight，遵循 MIT 许可。发行包保留原项目与第三方来源署名。"}</p><a href="https://github.com/datascale-ai/inksight" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-sm underline mt-2">{en ? "Original project & license" : "原项目与许可"}<ArrowUpRight size={15} className="ml-1" /></a></section>
+        <section className="local-panel"><h2>{en ? "About this home" : "关于本地版"}</h2><p>InkSight Local · {en ? "No account needed" : "无需账号"}</p><p className="mt-3">{en ? "Based on InkSight (MIT); independently owned local modifications use MITNC-1.1. Original project and third-party notices are included in the distribution." : "基于 InkSight（MIT）；自有本地修改采用 MITNC-1.1。发行包保留原项目与第三方来源署名。"}</p><a href="https://github.com/datascale-ai/inksight" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-sm underline mt-2">{en ? "Original project & license" : "原项目与许可"}<ArrowUpRight size={15} className="ml-1" /></a></section>
       </div>
     </div>
   </div>;
